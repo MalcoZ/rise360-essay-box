@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rise 360 Essay Box - Example</title>
+</head>
+<body>
+    <div style="max-width: 800px; margin: 0 auto; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+        
+        <h1>Rise 360 Essay Box Example</h1>
+        <p>This demonstrates how to use the essay box shortcodes in your Rise course.</p>
+        
+        <hr style="margin: 30px 0;">
+        
+        <h2>Question 1</h2>
+        <p>Below is an essay box using the shortcode: <code>[essay label="What did you learn today?"]</code></p>
+        
+        <!-- Essay Box 1 -->
+        [essay id="example1" label="What did you learn today?" placeholder="Share your key takeaways..."]
+        
+        <hr style="margin: 30px 0;">
+        
+        <h2>Question 2</h2>
+        <p>Another essay box: <code>[essay label="How will you apply this?"]</code></p>
+        
+        <!-- Essay Box 2 -->
+        [essay id="example2" label="How will you apply this knowledge in your work?" placeholder="Describe specific actions..."]
+        
+        <hr style="margin: 30px 0;">
+        
+        <h2>Question 3</h2>
+        <p>Final question: <code>[essay label="Any questions?"]</code></p>
+        
+        <!-- Essay Box 3 -->
+        [essay id="example3" label="Do you have any remaining questions?" placeholder="Ask anything..."]
+        
+        <hr style="margin: 30px 0;">
+        
+        <h2>Submit All Responses</h2>
+        <p>The submit button compiles all responses: <code>[essay_submit]</code></p>
+        
+        <!-- Submit Button -->
+        [essay_submit]
+        
+        <hr style="margin: 30px 0;">
+        
+        <div style="background: #f0f9ff; border-left: 4px solid #0284c7; padding: 15px; margin: 20px 0;">
+            <h3 style="margin-top: 0;">💡 Usage in Rise 360</h3>
+            <p>To use this in your Rise course:</p>
+            <ol>
+                <li>Add a "Custom Code" block to your Rise course</li>
+                <li>Include the script: <code>&lt;script src="path/to/kevin.js"&gt;&lt;/script&gt;</code></li>
+                <li>Add essay shortcodes in text blocks throughout your course</li>
+                <li>Add <code>[essay_submit]</code> on your final page</li>
+            </ol>
+        </div>
+        
+    </div>
+    
+    <!-- Include the Essay Box Script -->
+    <script src="kevin.js"></script>
+    
+</body>
+</html>
